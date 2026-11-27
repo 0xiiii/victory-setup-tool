@@ -1,0 +1,2 @@
+# Keep Windows line endings exactly as written (the .bat must stay CRLF).
+*.bat -text
